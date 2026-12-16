@@ -25,6 +25,9 @@ session-store:
     # For Redis in non-protected mode
     # uri: "redis://:password@localhost:6379/1"
 
+# Size of the worker pool (defaults to CPUs x 2)
+# worker_pool_size: 8
+
 # Configuration for HTTP tracing
 # If enabled is true but no zipkin-url is provided, spans will be logged
 http-tracing:
