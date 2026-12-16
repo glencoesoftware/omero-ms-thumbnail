@@ -146,7 +146,7 @@ public class ThumbnailMicroserviceVerticle extends AbstractVerticle {
         log.info("Starting verticle");
 
         DEFAULT_WORKER_POOL_SIZE =
-                Runtime.getRuntime().availableProcessors() * 2;
+                Math.min(Runtime.getRuntime().availableProcessors() * 2, 32);
 
         ConfigStoreOptions store = new ConfigStoreOptions()
                 .setType("file")
